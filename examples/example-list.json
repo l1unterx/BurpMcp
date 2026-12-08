@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "snapshot": "479283150591e1b53728c3c29afacb34",
+  "items": [
+    {
+      "id": "demo:3",
+      "revision": 1,
+      "service": "0",
+      "method": "GET",
+      "path": "/api/resources/42?owner=alice&owner=bob",
+      "timestamp": "2026-01-01T00:00:03.000000001Z",
+      "status": 200,
+      "request_size": 240,
+      "response_size": 324
+    },
+    {
+      "id": "demo:4",
+      "revision": 1,
+      "service": "0",
+      "method": "GET",
+      "path": "/api/resources/42",
+      "timestamp": "2026-01-01T00:00:04.000000001Z",
+      "status": 403,
+      "request_size": 214,
+      "response_size": 331
+    }
+  ],
+  "services": {
+    "0": {
+      "scheme": "https",
+      "host": "example.test",
+      "port": 443
+    }
+  },
+  "counts": {
+    "captured": 7,
+    "pre_scope": 2,
+    "scope_excluded": 0,
+    "unknown_scope": 0,
+    "unknown_timestamp_excluded": 0,
+    "evaluated": 0,
+    "skipped": 0,
+    "matched_unavailable_request": 0,
+    "matched_unavailable_response": 0,
+    "matched": 2
+  },
+  "search_complete": true,
+  "next_cursor": null,
+  "coverage": {
+    "capture": "synthetic",
+    "import_complete": true,
+    "source_history_outside_window": 0,
+    "evictions": 0,
+    "scan_errors": 0,
+    "tool_capture_drops": 0,
+    "basis": "retained evidence snapshot; not all Burp project traffic",
+    "metadata_only": true,
+    "whole_project_complete": false
+  },
+  "page_start": 0,
+  "page_end": 2
+}

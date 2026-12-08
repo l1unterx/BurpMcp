@@ -1,0 +1,46 @@
+{
+  "fixture": "seven synthetic exchanges, two identities; compressed JSON, binary and missing response",
+  "task": "Find resource 42 exchanges and inspect exact authorization/cookie/custom headers and response status",
+  "relevant_ids": [
+    "demo:3",
+    "demo:4"
+  ],
+  "selection_rate": 0.2857142857142857,
+  "missed_evidence": [],
+  "all_raw": {
+    "calls": 7,
+    "input_bytes": 371,
+    "output_bytes": 9164,
+    "local_seconds": 0.0002939589976449497
+  },
+  "selective": {
+    "calls": 3,
+    "input_bytes": 351,
+    "output_bytes": 3332,
+    "local_seconds": 0.0003528339984768536
+  },
+  "schema_bytes": 21403,
+  "token_counts": null,
+  "note": "UTF-8 JSON payload bytes, not tokens. In-process fixture timings exclude MCP/network latency. Schemas counted once; SDK descriptions/envelopes add overhead. Compressed raw data can be smaller than decoded text; this benchmark does not promise universal savings.",
+  "tool_catalogs": {
+    "history": {
+      "tools": 6,
+      "schema_bytes": 6131,
+      "names_descriptions_schemas_bytes": 7617
+    },
+    "full": {
+      "tools": 23,
+      "schema_bytes": 21403,
+      "names_descriptions_schemas_bytes": 26922
+    }
+  },
+  "late_json_value": {
+    "task": "Retrieve a known token field in the second array item after 200000 padding characters",
+    "full_body_output_bytes": 200856,
+    "selected_value_output_bytes": 568,
+    "index_then_value_output_bytes": 1746,
+    "index_complete": true,
+    "selected_value_exact": true,
+    "scope": "Selected field only; not a full review of the exchange"
+  }
+}

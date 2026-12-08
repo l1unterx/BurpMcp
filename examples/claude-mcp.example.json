@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "burp-traffic": {
+      "type": "stdio",
+      "command": "REPLACE_WITH_ABSOLUTE_VENV_PYTHON_PATH",
+      "args": ["-m", "burp_traffic.server", "--profile", "history"]
+    }
+  }
+}

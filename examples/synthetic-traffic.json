@@ -1,0 +1,588 @@
+[
+  {
+    "metadata": {
+      "id": "demo:1",
+      "source_id": 1,
+      "revision": 1,
+      "capture_stage": "synthetic_api_bytes",
+      "timestamp_source": "synthetic",
+      "timestamp": "2026-01-01T00:00:01.000000001Z",
+      "method": "POST",
+      "path": "/login",
+      "url": "https://example.test/login",
+      "service": {
+        "scheme": "https",
+        "host": "example.test",
+        "port": 443
+      },
+      "in_scope": true,
+      "status": 200,
+      "request": {
+        "state": "available",
+        "length": 260,
+        "sha256": "9b2510c8fa72cb914004d5619407353aab4b2cdbf4de170fe9e0e92197bb6cef",
+        "protocol": "HTTP/1.1",
+        "body_offset": 208,
+        "api_body_matches_raw_suffix": true,
+        "api_body_length": 52,
+        "api_body_sha256": "4c2f39900a8cbb7e7445bed6ccf010aab7a2bba671a20bd7c59fc51bd7dceb97",
+        "headers": [
+          [
+            "Host",
+            "example.test"
+          ],
+          [
+            "Authorization",
+            "Bearer synthetic-alice-token"
+          ],
+          [
+            "Cookie",
+            "session=synthetic-alice; csrf=synthetic-csrf"
+          ],
+          [
+            "X-Role",
+            "user"
+          ],
+          [
+            "X-Role",
+            "duplicate"
+          ],
+          [
+            "Content-Type",
+            "application/json"
+          ]
+        ]
+      },
+      "response": {
+        "state": "available",
+        "length": 324,
+        "sha256": "fca9cb54b26714db51f20745224ebef77d67acafa14e753d424bd7e1b6e54fc0",
+        "protocol": "HTTP/1.1",
+        "body_offset": 172,
+        "api_body_matches_raw_suffix": true,
+        "api_body_length": 152,
+        "api_body_sha256": "487877a10f7b5737458a6f3a86ac57bed0036e406d8d4810775baf6eb12aa842",
+        "headers": [
+          [
+            "Content-Type",
+            "application/json"
+          ],
+          [
+            "Content-Encoding",
+            "gzip"
+          ],
+          [
+            "Set-Cookie",
+            "session=synthetic-rotated; HttpOnly; Secure; SameSite=Lax"
+          ],
+          [
+            "Location",
+            "/api/resources"
+          ]
+        ]
+      },
+      "request_sent_at": null,
+      "response_completed_at": null,
+      "duration_ms": null
+    },
+    "request": "UE9TVCAvbG9naW4gSFRUUC8xLjENCkhvc3Q6IGV4YW1wbGUudGVzdA0KQXV0aG9yaXphdGlvbjogQmVhcmVyIHN5bnRoZXRpYy1hbGljZS10b2tlbg0KQ29va2llOiBzZXNzaW9uPXN5bnRoZXRpYy1hbGljZTsgY3NyZj1zeW50aGV0aWMtY3NyZg0KWC1Sb2xlOiB1c2VyDQpYLVJvbGU6IGR1cGxpY2F0ZQ0KQ29udGVudC1UeXBlOiBhcHBsaWNhdGlvbi9qc29uDQoNCnsidXNlcm5hbWUiOiJhbGljZSIsInBhc3N3b3JkIjoic3ludGhldGljLXBhc3N3b3JkIn0=",
+    "response": "SFRUUC8xLjEgMjAwIE9LDQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2pzb24NCkNvbnRlbnQtRW5jb2Rpbmc6IGd6aXANClNldC1Db29raWU6IHNlc3Npb249c3ludGhldGljLXJvdGF0ZWQ7IEh0dHBPbmx5OyBTZWN1cmU7IFNhbWVTaXRlPUxheA0KTG9jYXRpb246IC9hcGkvcmVzb3VyY2VzDQoNCh+LCAAAAAAAAP/tx7kNg0AQAMBW0MbQAN2s4AJLB0a8gUXvuAIqmMnmF99rLmv0kfUzlGhjzD3/3XJaaunOrEdpRERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERE5DVxPzzagoFzmAAA"
+  },
+  {
+    "metadata": {
+      "id": "demo:2",
+      "source_id": 2,
+      "revision": 1,
+      "capture_stage": "synthetic_api_bytes",
+      "timestamp_source": "synthetic",
+      "timestamp": "2026-01-01T00:00:02.000000001Z",
+      "method": "GET",
+      "path": "/api/resources",
+      "url": "https://example.test/api/resources",
+      "service": {
+        "scheme": "https",
+        "host": "example.test",
+        "port": 443
+      },
+      "in_scope": true,
+      "status": 200,
+      "request": {
+        "state": "available",
+        "length": 215,
+        "sha256": "06fcaba2c0be944201f327a90aab7be44ccd41ab1cb975a937808fa7232b94e8",
+        "protocol": "HTTP/1.1",
+        "body_offset": 215,
+        "api_body_matches_raw_suffix": true,
+        "api_body_length": 0,
+        "api_body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "headers": [
+          [
+            "Host",
+            "example.test"
+          ],
+          [
+            "Authorization",
+            "Bearer synthetic-alice-token"
+          ],
+          [
+            "Cookie",
+            "session=synthetic-alice; csrf=synthetic-csrf"
+          ],
+          [
+            "X-Role",
+            "user"
+          ],
+          [
+            "X-Role",
+            "duplicate"
+          ],
+          [
+            "Content-Type",
+            "application/json"
+          ]
+        ]
+      },
+      "response": {
+        "state": "available",
+        "length": 324,
+        "sha256": "fca9cb54b26714db51f20745224ebef77d67acafa14e753d424bd7e1b6e54fc0",
+        "protocol": "HTTP/1.1",
+        "body_offset": 172,
+        "api_body_matches_raw_suffix": true,
+        "api_body_length": 152,
+        "api_body_sha256": "487877a10f7b5737458a6f3a86ac57bed0036e406d8d4810775baf6eb12aa842",
+        "headers": [
+          [
+            "Content-Type",
+            "application/json"
+          ],
+          [
+            "Content-Encoding",
+            "gzip"
+          ],
+          [
+            "Set-Cookie",
+            "session=synthetic-rotated; HttpOnly; Secure; SameSite=Lax"
+          ],
+          [
+            "Location",
+            "/api/resources"
+          ]
+        ]
+      },
+      "request_sent_at": null,
+      "response_completed_at": null,
+      "duration_ms": null
+    },
+    "request": "R0VUIC9hcGkvcmVzb3VyY2VzIEhUVFAvMS4xDQpIb3N0OiBleGFtcGxlLnRlc3QNCkF1dGhvcml6YXRpb246IEJlYXJlciBzeW50aGV0aWMtYWxpY2UtdG9rZW4NCkNvb2tpZTogc2Vzc2lvbj1zeW50aGV0aWMtYWxpY2U7IGNzcmY9c3ludGhldGljLWNzcmYNClgtUm9sZTogdXNlcg0KWC1Sb2xlOiBkdXBsaWNhdGUNCkNvbnRlbnQtVHlwZTogYXBwbGljYXRpb24vanNvbg0KDQo=",
+    "response": "SFRUUC8xLjEgMjAwIE9LDQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2pzb24NCkNvbnRlbnQtRW5jb2Rpbmc6IGd6aXANClNldC1Db29raWU6IHNlc3Npb249c3ludGhldGljLXJvdGF0ZWQ7IEh0dHBPbmx5OyBTZWN1cmU7IFNhbWVTaXRlPUxheA0KTG9jYXRpb246IC9hcGkvcmVzb3VyY2VzDQoNCh+LCAAAAAAAAP/tx7kNg0AQAMBW0MbQAN2s4AJLB0a8gUXvuAIqmMnmF99rLmv0kfUzlGhjzD3/3XJaaunOrEdpRERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERE5DVxPzzagoFzmAAA"
+  },
+  {
+    "metadata": {
+      "id": "demo:3",
+      "source_id": 3,
+      "revision": 1,
+      "capture_stage": "synthetic_api_bytes",
+      "timestamp_source": "synthetic",
+      "timestamp": "2026-01-01T00:00:03.000000001Z",
+      "method": "GET",
+      "path": "/api/resources/42?owner=alice&owner=bob",
+      "url": "https://example.test/api/resources/42?owner=alice&owner=bob",
+      "service": {
+        "scheme": "https",
+        "host": "example.test",
+        "port": 443
+      },
+      "in_scope": true,
+      "status": 200,
+      "request": {
+        "state": "available",
+        "length": 240,
+        "sha256": "6d113c50532a1c67157b5708bf000fb8c87c7a59fc3a42d36f0148165ffe9b5b",
+        "protocol": "HTTP/1.1",
+        "body_offset": 240,
+        "api_body_matches_raw_suffix": true,
+        "api_body_length": 0,
+        "api_body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "headers": [
+          [
+            "Host",
+            "example.test"
+          ],
+          [
+            "Authorization",
+            "Bearer synthetic-alice-token"
+          ],
+          [
+            "Cookie",
+            "session=synthetic-alice; csrf=synthetic-csrf"
+          ],
+          [
+            "X-Role",
+            "user"
+          ],
+          [
+            "X-Role",
+            "duplicate"
+          ],
+          [
+            "Content-Type",
+            "application/json"
+          ]
+        ]
+      },
+      "response": {
+        "state": "available",
+        "length": 324,
+        "sha256": "fca9cb54b26714db51f20745224ebef77d67acafa14e753d424bd7e1b6e54fc0",
+        "protocol": "HTTP/1.1",
+        "body_offset": 172,
+        "api_body_matches_raw_suffix": true,
+        "api_body_length": 152,
+        "api_body_sha256": "487877a10f7b5737458a6f3a86ac57bed0036e406d8d4810775baf6eb12aa842",
+        "headers": [
+          [
+            "Content-Type",
+            "application/json"
+          ],
+          [
+            "Content-Encoding",
+            "gzip"
+          ],
+          [
+            "Set-Cookie",
+            "session=synthetic-rotated; HttpOnly; Secure; SameSite=Lax"
+          ],
+          [
+            "Location",
+            "/api/resources"
+          ]
+        ]
+      },
+      "request_sent_at": null,
+      "response_completed_at": null,
+      "duration_ms": null
+    },
+    "request": "R0VUIC9hcGkvcmVzb3VyY2VzLzQyP293bmVyPWFsaWNlJm93bmVyPWJvYiBIVFRQLzEuMQ0KSG9zdDogZXhhbXBsZS50ZXN0DQpBdXRob3JpemF0aW9uOiBCZWFyZXIgc3ludGhldGljLWFsaWNlLXRva2VuDQpDb29raWU6IHNlc3Npb249c3ludGhldGljLWFsaWNlOyBjc3JmPXN5bnRoZXRpYy1jc3JmDQpYLVJvbGU6IHVzZXINClgtUm9sZTogZHVwbGljYXRlDQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2pzb24NCg0K",
+    "response": "SFRUUC8xLjEgMjAwIE9LDQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2pzb24NCkNvbnRlbnQtRW5jb2Rpbmc6IGd6aXANClNldC1Db29raWU6IHNlc3Npb249c3ludGhldGljLXJvdGF0ZWQ7IEh0dHBPbmx5OyBTZWN1cmU7IFNhbWVTaXRlPUxheA0KTG9jYXRpb246IC9hcGkvcmVzb3VyY2VzDQoNCh+LCAAAAAAAAP/tx7kNg0AQAMBW0MbQAN2s4AJLB0a8gUXvuAIqmMnmF99rLmv0kfUzlGhjzD3/3XJaaunOrEdpRERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERE5DVxPzzagoFzmAAA"
+  },
+  {
+    "metadata": {
+      "id": "demo:4",
+      "source_id": 4,
+      "revision": 1,
+      "capture_stage": "synthetic_api_bytes",
+      "timestamp_source": "synthetic",
+      "timestamp": "2026-01-01T00:00:04.000000001Z",
+      "method": "GET",
+      "path": "/api/resources/42",
+      "url": "https://example.test/api/resources/42",
+      "service": {
+        "scheme": "https",
+        "host": "example.test",
+        "port": 443
+      },
+      "in_scope": true,
+      "status": 403,
+      "request": {
+        "state": "available",
+        "length": 214,
+        "sha256": "bac2dc68dd45aff699be193b15b232069a50e75d905b52ab9f4f1eafa836dd4e",
+        "protocol": "HTTP/1.1",
+        "body_offset": 214,
+        "api_body_matches_raw_suffix": true,
+        "api_body_length": 0,
+        "api_body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "headers": [
+          [
+            "Host",
+            "example.test"
+          ],
+          [
+            "Authorization",
+            "Bearer synthetic-bob-token"
+          ],
+          [
+            "Cookie",
+            "session=synthetic-bob; csrf=synthetic-csrf"
+          ],
+          [
+            "X-Role",
+            "user"
+          ],
+          [
+            "X-Role",
+            "duplicate"
+          ],
+          [
+            "Content-Type",
+            "application/json"
+          ]
+        ]
+      },
+      "response": {
+        "state": "available",
+        "length": 331,
+        "sha256": "6a051365a7c074aab71de3d1dafa858d134c7c77fa3a8cee10c2954a231bdbb6",
+        "protocol": "HTTP/1.1",
+        "body_offset": 179,
+        "api_body_matches_raw_suffix": true,
+        "api_body_length": 152,
+        "api_body_sha256": "487877a10f7b5737458a6f3a86ac57bed0036e406d8d4810775baf6eb12aa842",
+        "headers": [
+          [
+            "Content-Type",
+            "application/json"
+          ],
+          [
+            "Content-Encoding",
+            "gzip"
+          ],
+          [
+            "Set-Cookie",
+            "session=synthetic-rotated; HttpOnly; Secure; SameSite=Lax"
+          ],
+          [
+            "Location",
+            "/api/resources"
+          ]
+        ]
+      },
+      "request_sent_at": null,
+      "response_completed_at": null,
+      "duration_ms": null
+    },
+    "request": "R0VUIC9hcGkvcmVzb3VyY2VzLzQyIEhUVFAvMS4xDQpIb3N0OiBleGFtcGxlLnRlc3QNCkF1dGhvcml6YXRpb246IEJlYXJlciBzeW50aGV0aWMtYm9iLXRva2VuDQpDb29raWU6IHNlc3Npb249c3ludGhldGljLWJvYjsgY3NyZj1zeW50aGV0aWMtY3NyZg0KWC1Sb2xlOiB1c2VyDQpYLVJvbGU6IGR1cGxpY2F0ZQ0KQ29udGVudC1UeXBlOiBhcHBsaWNhdGlvbi9qc29uDQoNCg==",
+    "response": "SFRUUC8xLjEgNDAzIEZvcmJpZGRlbg0KQ29udGVudC1UeXBlOiBhcHBsaWNhdGlvbi9qc29uDQpDb250ZW50LUVuY29kaW5nOiBnemlwDQpTZXQtQ29va2llOiBzZXNzaW9uPXN5bnRoZXRpYy1yb3RhdGVkOyBIdHRwT25seTsgU2VjdXJlOyBTYW1lU2l0ZT1MYXgNCkxvY2F0aW9uOiAvYXBpL3Jlc291cmNlcw0KDQofiwgAAAAAAAD/7ce5DYNAEADAVtDG0ADdrOACSwdGvIFF77gCKpjJ5hffay5r9JH1M5RoY8w9/91yWmrpzqxHaUREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREROQ1cT882oKBc5gAAA=="
+  },
+  {
+    "metadata": {
+      "id": "demo:5",
+      "source_id": 5,
+      "revision": 1,
+      "capture_stage": "synthetic_api_bytes",
+      "timestamp_source": "synthetic",
+      "timestamp": "2026-01-01T00:00:05.000000001Z",
+      "method": "GET",
+      "path": "/redirect",
+      "url": "https://example.test/redirect",
+      "service": {
+        "scheme": "https",
+        "host": "example.test",
+        "port": 443
+      },
+      "in_scope": true,
+      "status": 302,
+      "request": {
+        "state": "available",
+        "length": 206,
+        "sha256": "7d6fb149521e3e83e2bfc8b0e90acb3476a4e105250cff1e44ecc63ea2219aa1",
+        "protocol": "HTTP/1.1",
+        "body_offset": 206,
+        "api_body_matches_raw_suffix": true,
+        "api_body_length": 0,
+        "api_body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "headers": [
+          [
+            "Host",
+            "example.test"
+          ],
+          [
+            "Authorization",
+            "Bearer synthetic-bob-token"
+          ],
+          [
+            "Cookie",
+            "session=synthetic-bob; csrf=synthetic-csrf"
+          ],
+          [
+            "X-Role",
+            "user"
+          ],
+          [
+            "X-Role",
+            "duplicate"
+          ],
+          [
+            "Content-Type",
+            "application/json"
+          ]
+        ]
+      },
+      "response": {
+        "state": "available",
+        "length": 327,
+        "sha256": "49cfc45b657f4b7596ad0fdeb751036d62584851acb69f8da82722630c536458",
+        "protocol": "HTTP/1.1",
+        "body_offset": 175,
+        "api_body_matches_raw_suffix": true,
+        "api_body_length": 152,
+        "api_body_sha256": "487877a10f7b5737458a6f3a86ac57bed0036e406d8d4810775baf6eb12aa842",
+        "headers": [
+          [
+            "Content-Type",
+            "application/json"
+          ],
+          [
+            "Content-Encoding",
+            "gzip"
+          ],
+          [
+            "Set-Cookie",
+            "session=synthetic-rotated; HttpOnly; Secure; SameSite=Lax"
+          ],
+          [
+            "Location",
+            "/api/resources"
+          ]
+        ]
+      },
+      "request_sent_at": null,
+      "response_completed_at": null,
+      "duration_ms": null
+    },
+    "request": "R0VUIC9yZWRpcmVjdCBIVFRQLzEuMQ0KSG9zdDogZXhhbXBsZS50ZXN0DQpBdXRob3JpemF0aW9uOiBCZWFyZXIgc3ludGhldGljLWJvYi10b2tlbg0KQ29va2llOiBzZXNzaW9uPXN5bnRoZXRpYy1ib2I7IGNzcmY9c3ludGhldGljLWNzcmYNClgtUm9sZTogdXNlcg0KWC1Sb2xlOiBkdXBsaWNhdGUNCkNvbnRlbnQtVHlwZTogYXBwbGljYXRpb24vanNvbg0KDQo=",
+    "response": "SFRUUC8xLjEgMzAyIEZvdW5kDQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2pzb24NCkNvbnRlbnQtRW5jb2Rpbmc6IGd6aXANClNldC1Db29raWU6IHNlc3Npb249c3ludGhldGljLXJvdGF0ZWQ7IEh0dHBPbmx5OyBTZWN1cmU7IFNhbWVTaXRlPUxheA0KTG9jYXRpb246IC9hcGkvcmVzb3VyY2VzDQoNCh+LCAAAAAAAAP/tx7kNg0AQAMBW0MbQAN2s4AJLB0a8gUXvuAIqmMnmF99rLmv0kfUzlGhjzD3/3XJaaunOrEdpRERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERERE5DVxPzzagoFzmAAA"
+  },
+  {
+    "metadata": {
+      "id": "demo:6",
+      "source_id": 6,
+      "revision": 1,
+      "capture_stage": "synthetic_api_bytes",
+      "timestamp_source": "synthetic",
+      "timestamp": "2026-01-01T00:00:06.000000001Z",
+      "method": "GET",
+      "path": "/binary",
+      "url": "https://example.test/binary",
+      "service": {
+        "scheme": "https",
+        "host": "example.test",
+        "port": 443
+      },
+      "in_scope": true,
+      "status": 200,
+      "request": {
+        "state": "available",
+        "length": 204,
+        "sha256": "50ab63575bd6fc51fc7d226b7103d8fe6ecceda246763c1618b909e9d8b92cd9",
+        "protocol": "HTTP/1.1",
+        "body_offset": 204,
+        "api_body_matches_raw_suffix": true,
+        "api_body_length": 0,
+        "api_body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "headers": [
+          [
+            "Host",
+            "example.test"
+          ],
+          [
+            "Authorization",
+            "Bearer synthetic-bob-token"
+          ],
+          [
+            "Cookie",
+            "session=synthetic-bob; csrf=synthetic-csrf"
+          ],
+          [
+            "X-Role",
+            "user"
+          ],
+          [
+            "X-Role",
+            "duplicate"
+          ],
+          [
+            "Content-Type",
+            "application/json"
+          ]
+        ]
+      },
+      "response": {
+        "state": "available",
+        "length": 62,
+        "sha256": "623f9d7fa332b947bac64595cb1a5d27a7031480f1439a3ba69d6c17d64c9df5",
+        "protocol": "HTTP/1.1",
+        "body_offset": 59,
+        "api_body_matches_raw_suffix": true,
+        "api_body_length": 3,
+        "api_body_sha256": "ef192b7af54e943f206ab27075ec1805384c972c9959fc5820f1fa7d5268fcef",
+        "headers": [
+          [
+            "Content-Type",
+            "application/octet-stream"
+          ]
+        ]
+      },
+      "request_sent_at": null,
+      "response_completed_at": null,
+      "duration_ms": null
+    },
+    "request": "R0VUIC9iaW5hcnkgSFRUUC8xLjENCkhvc3Q6IGV4YW1wbGUudGVzdA0KQXV0aG9yaXphdGlvbjogQmVhcmVyIHN5bnRoZXRpYy1ib2ItdG9rZW4NCkNvb2tpZTogc2Vzc2lvbj1zeW50aGV0aWMtYm9iOyBjc3JmPXN5bnRoZXRpYy1jc3JmDQpYLVJvbGU6IHVzZXINClgtUm9sZTogZHVwbGljYXRlDQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2pzb24NCg0K",
+    "response": "SFRUUC8xLjEgMjAwIE9LDQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbQ0KDQr/AIA="
+  },
+  {
+    "metadata": {
+      "id": "demo:7",
+      "source_id": 7,
+      "revision": 1,
+      "capture_stage": "synthetic_api_bytes",
+      "timestamp_source": "synthetic",
+      "timestamp": "2026-01-01T00:00:07.000000001Z",
+      "method": "GET",
+      "path": "/pending",
+      "url": "https://example.test/pending",
+      "service": {
+        "scheme": "https",
+        "host": "example.test",
+        "port": 443
+      },
+      "in_scope": true,
+      "status": null,
+      "request": {
+        "state": "available",
+        "length": 205,
+        "sha256": "6885328cc98d10ff1a9455d4a463c6d8d05f1b7040038b5fdd0a2585b47473a3",
+        "protocol": "HTTP/1.1",
+        "body_offset": 205,
+        "api_body_matches_raw_suffix": true,
+        "api_body_length": 0,
+        "api_body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "headers": [
+          [
+            "Host",
+            "example.test"
+          ],
+          [
+            "Authorization",
+            "Bearer synthetic-bob-token"
+          ],
+          [
+            "Cookie",
+            "session=synthetic-bob; csrf=synthetic-csrf"
+          ],
+          [
+            "X-Role",
+            "user"
+          ],
+          [
+            "X-Role",
+            "duplicate"
+          ],
+          [
+            "Content-Type",
+            "application/json"
+          ]
+        ]
+      },
+      "response": {
+        "state": "unavailable"
+      },
+      "request_sent_at": null,
+      "response_completed_at": null,
+      "duration_ms": null
+    },
+    "request": "R0VUIC9wZW5kaW5nIEhUVFAvMS4xDQpIb3N0OiBleGFtcGxlLnRlc3QNCkF1dGhvcml6YXRpb246IEJlYXJlciBzeW50aGV0aWMtYm9iLXRva2VuDQpDb29raWU6IHNlc3Npb249c3ludGhldGljLWJvYjsgY3NyZj1zeW50aGV0aWMtY3NyZg0KWC1Sb2xlOiB1c2VyDQpYLVJvbGU6IGR1cGxpY2F0ZQ0KQ29udGVudC1UeXBlOiBhcHBsaWNhdGlvbi9qc29uDQoNCg==",
+    "response": null
+  }
+]

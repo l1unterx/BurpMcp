@@ -1,0 +1,17 @@
+.venv/
+.deps/
+build/
+# dist/ is regenerable; but we DO sync the prebuilt extension JAR + its checksums
+# so every device can load it into Burp without a build step (Java bytecode is
+# cross-platform). Everything else under dist/ (wheels, sdists) stays ignored.
+dist/*
+!dist/burp-traffic-provider.jar
+!dist/SHA256SUMS.txt
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+# Per-device runtime secret: random loopback port + auth token. NEVER sync.
+bridge.json
+.env
+javac.*.args
